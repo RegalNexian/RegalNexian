@@ -8,8 +8,8 @@ From Logo to Java to Python 🚀 | Started programming in early school days, jou
 Skills: JAVA  / JS / HTML / CSS/PYTHON
 <img align="right" alt="coding" width="400" src="https://media.giphy.com/media/3oEduOXu3DBfTazzaw/giphy.gif">
 
-- 🔭 I’m currently working on a Online Examination Website 
-- 🌱 I’m currently learning DSA 
+- 🔭 I’m currently resting
+- 🌱 I’m currently learning Nothing
 
 - 📫 How to reach me: p.soumyasundars@gmail.com 
 - 😄 Pronouns: HE/HIM 
